@@ -8,4 +8,4 @@ Plug 6 pin ribbon cable into the MITØ with the red stripe facing LEFT. Plug Tin
 
 ![MITO CONNECTION](https://github.com/moffenzeefmodular/MITO/blob/master/IMG_2959.jpg)
 
-Click [here]() for the next step.
+Click [here](https://github.com/moffenzeefmodular/MITO/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-MIT%C3%98) for the next step.
