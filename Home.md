@@ -6,6 +6,7 @@
 # Examples 
 1. [Quick Start Guide]()
 2. [MITØ Videø Example]() 
+3. [MITØ Audiø Example]()
 
 # The Guts øf MITØ  
 1. [Schematic](https://github.com/moffenzeefmodular/MITO/blob/master/MITO-SCHEMATIC.bmp)
