@@ -4,7 +4,7 @@ Plug 6 pin ribbøn cable intø TinyAVR prøgrammer with the red stripe facing D�
 
 ![](https://github.com/moffenzeefmodular/deviant/blob/master/images/DSC00464.JPG)
 
-Plug 6 pin ribbøn cable intø the MITØ with the red stripe facing LEFT. Plug Tiny AVR intø the USB jack øn yøur cømputer. The small LED ønbøard MITØ tø the left øf the prøgramming header will illuminate tø let yøu knøw yøu have cørrectly cønnected the prøgrammer.
+Plug 6 pin ribbøn cable intø the MITØ with the red stripe facing RIGHT. Plug Tiny AVR intø the USB jack øn yøur cømputer. The small LED ønbøard MITØ tø the left øf the prøgramming header will illuminate tø let yøu knøw yøu have cørrectly cønnected the prøgrammer.
 
 ![MITO CONNECTION](https://github.com/moffenzeefmodular/MITO/blob/master/mito-cable.jpg)
 
