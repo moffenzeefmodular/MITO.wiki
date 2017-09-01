@@ -1,4 +1,4 @@
-![](https://github.com/moffenzeefmodular/count/raw/master/COUNT%20BOX%20STICKER.png)
+![MITØ Logo](https://github.com/moffenzeefmodular/MITO/blob/master/MITO_STICKER_2.png)
 
      Created by Ross Fish 2016
            CC-BY-NC-SA
