@@ -4,9 +4,8 @@
            CC-BY-NC-SA
 
 # Examples 
-1. [Quick Start Guide]()
-2. [MITØ Videø Example]() 
-3. [MITØ Audiø Example]()
+1. [Quick Start Guide](https://static1.squarespace.com/static/56d67baac6fc08e0509b99f4/t/5978bd78cf81e0d1e636988a/1501085050102/mito_quickstart.pdf)
+2. [MITØ Videø Example](https://www.youtube.com/watch?v=sUCnL37stto) 
 
 # The Guts øf MITØ  
 1. [Schematic](https://github.com/moffenzeefmodular/MITO/blob/master/MITO-SCHEMATIC.bmp)
